@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /ornek/
 Sitemap: https://kavriva-dijital.netlify.app/sitemap.xml
