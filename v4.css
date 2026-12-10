@@ -198,6 +198,8 @@ details p{padding:0 40px 24px 0;max-width:40em}
 @keyframes yan{0%,12%,24%,40%{opacity:.25;box-shadow:none}8%,18%,32%,55%,100%{opacity:1}}
 .son h2{font-size:clamp(46px,8vw,124px);letter-spacing:-.06em}
 .son p{margin:22px 0 30px;font-size:20px;max-width:28em}
+.son .eposta{margin:26px 0 0;overflow-wrap:anywhere}
+.eposta a{font-weight:700;text-underline-offset:5px;text-decoration-color:var(--altin)}
 footer{background:var(--gece);color:var(--krem);font-size:15.5px}
 footer .kap{display:grid;grid-template-columns:auto 1fr auto;gap:10px 32px;align-items:center;padding-block:28px 34px}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}

@@ -17,5 +17,5 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,300..500&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Kavriva Dijital","description":"Web sitesi tasarımı ve Meta reklam yönetimi.","areaServed":"TR","url":"https://kavriva-dijital.netlify.app/","sameAs":["https://www.instagram.com/kavriva.dijital/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Kavriva Dijital","description":"Web sitesi tasarımı ve Meta reklam yönetimi.","areaServed":"TR","email":"kavrivadijital@gmail.com","url":"https://kavriva-dijital.netlify.app/","sameAs":["https://www.instagram.com/kavriva.dijital/"]}</script>
 </head>

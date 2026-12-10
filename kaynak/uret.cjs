@@ -97,10 +97,11 @@ ${eski.replace('<link rel="stylesheet" href="style.css">', '<link rel="styleshee
   <div class="levha" aria-hidden="true"><span id="levha">Sizin işletmeniz</span></div>
   <h2>Işığı birlikte yakalım.</h2><p>Neye ihtiyacınız olduğunu kısaca yazın, yazılı ve net bir teklifle dönelim.</p>
   <div class="dugmeler"><a class="dugme acik" href="${IG}" ${yeni}>Instagram'dan yazın</a><a class="dugme wa" href="${wa('Merhaba, Kavriva sitesinden yazıyorum.')}" ${yeni}>WhatsApp'tan yazın</a></div>
+  <p class="eposta">E-posta: <a href="mailto:kavrivadijital@gmail.com">kavrivadijital@gmail.com</a></p>
 </div>
 </section>
 </main>
-<footer><div class="kap"><a class="marka" href="#giris">Kavriva <i>Dijital</i></a><p>Dijitalde güçlü bir ilk izlenim.</p><nav aria-label="Alt menü"><a href="gizlilik.html">Gizlilik ve KVKK</a><a href="kosullar.html">Hizmet koşulları</a><a href="https://www.instagram.com/kavriva.dijital/" ${yeni}>@kavriva.dijital</a></nav><small>© 2026 Kavriva Dijital. Bu sitede çerez veya takip aracı kullanılmaz.</small></div></footer>
+<footer><div class="kap"><a class="marka" href="#giris">Kavriva <i>Dijital</i></a><p>Dijitalde güçlü bir ilk izlenim.</p><nav aria-label="Alt menü"><a href="gizlilik.html">Gizlilik ve KVKK</a><a href="kosullar.html">Hizmet koşulları</a><a href="https://www.instagram.com/kavriva.dijital/" ${yeni}>@kavriva.dijital</a><a href="mailto:kavrivadijital@gmail.com">E-posta</a></nav><small>© 2026 Kavriva Dijital. Bu sitede çerez veya takip aracı kullanılmaz.</small></div></footer>
 <script type="module" src="v4.js"></script>
 </body>
 </html>
