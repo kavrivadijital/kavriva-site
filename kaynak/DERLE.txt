@@ -1,0 +1,3 @@
+Sayfa: node kaynak/uret.cjs
+Kod:   three@0.180.0 ve esbuild@0.25.10 kurulu bir klasörle:
+       NODE_PATH=<klasör>/node_modules esbuild kaynak/sayfa.js --bundle --minify --format=esm --outfile=v4.js
