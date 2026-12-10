@@ -24,7 +24,7 @@ ${eski.replace('<link rel="stylesheet" href="style.css">', '<link rel="styleshee
 <header class="ust" id="ust">
   <a class="marka" href="#giris" aria-label="Kavriva Dijital, sayfa başı">Kavriva <i>Dijital</i></a>
   <nav id="menu" aria-label="Ana menü"><a href="#hizmetler">Hizmetler</a><a href="#dene">Sitenizi deneyin</a><a href="#yontem">Yöntem</a><a href="#fiyatlar">Fiyatlar</a><a href="#sorular">Sorular</a></nav>
-  <a class="dugme kucuk" href="${IG}" ${yeni}>Mesaj atın</a>
+  <a class="dugme kucuk" id="mesaj" href="#iletisim" aria-haspopup="dialog">Mesaj atın</a>
   <button class="mdugme" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
 </header>
 
@@ -102,6 +102,14 @@ ${eski.replace('<link rel="stylesheet" href="style.css">', '<link rel="styleshee
 </section>
 </main>
 <footer><div class="kap"><a class="marka" href="#giris">Kavriva <i>Dijital</i></a><p>Dijitalde güçlü bir ilk izlenim.</p><nav aria-label="Alt menü"><a href="gizlilik.html">Gizlilik ve KVKK</a><a href="kosullar.html">Hizmet koşulları</a><a href="https://www.instagram.com/kavriva.dijital/" ${yeni}>@kavriva.dijital</a><a href="mailto:kavrivadijital@gmail.com">E-posta</a></nav><small>© 2026 Kavriva Dijital. Bu sitede çerez veya takip aracı kullanılmaz.</small></div></footer>
+<dialog id="panel" aria-labelledby="panel-b"><div class="panel-ic">
+  <button type="button" class="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <h2 id="panel-b">Nereden yazmak istersiniz?</h2>
+  <a href="${IG}" ${yeni}><b>Instagram</b><span>@kavriva.dijital</span>${ok}</a>
+  <a href="${wa('Merhaba, Kavriva sitesinden yazıyorum.')}" ${yeni}><b>WhatsApp</b><span>0507 112 80 81</span>${ok}</a>
+  <a href="mailto:kavrivadijital@gmail.com?subject=${encodeURIComponent('Web sitesinden mesaj')}"><b>E-posta</b><span>kavrivadijital@gmail.com</span>${ok}</a>
+  <p>İşletmenizin adını ve neye ihtiyacınız olduğunu yazmanız yeterli.</p>
+</div></dialog>
 <script type="module" src="v4.js"></script>
 </body>
 </html>

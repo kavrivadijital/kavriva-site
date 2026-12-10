@@ -66,6 +66,11 @@ miniCiz();
 // ---------- menü ve küçük hareketler ----------
 const md = $('.mdugme'), menu = (a) => { kok.classList.toggle('menu', a); md.setAttribute('aria-expanded', a); md.textContent = a ? 'Kapat' : 'Menü'; };
 md.addEventListener('click', () => menu(!kok.classList.contains('menu'))); $('#menu').addEventListener('click', (e) => e.target.tagName === 'A' && menu(false)); addEventListener('keydown', (e) => e.key === 'Escape' && menu(false));
+const panel = $('#panel');
+if (panel.showModal) {
+  $('#mesaj').addEventListener('click', (e) => { e.preventDefault(); menu(false); panel.showModal(); });
+  panel.addEventListener('click', (e) => { if (e.target === panel || e.target.closest('.kapat,a')) panel.close(); });
+}
 if (!sakin && 'IntersectionObserver' in window) {
   kok.classList.add('canli'); const io = new IntersectionObserver((l) => l.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('gor'); io.unobserve(e.target); } }), { threshold: .2 });
   document.querySelectorAll('.yontem ol,.analiz ul,.levha,.ekranlar').forEach((e) => io.observe(e));
