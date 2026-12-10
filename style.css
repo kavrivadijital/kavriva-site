@@ -172,7 +172,7 @@ h1,h2,h3,p{margin:0}
 .sheet__l small{color:var(--muted);font-size:14px}
 
 /* Fiyatlar */
-.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
 .price__g{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding-bottom:14px;border-bottom:1px solid var(--ink)}
 .pr{display:flex;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
 .pr b{display:block;font-size:19px;letter-spacing:-.02em;font-weight:600}
