@@ -288,3 +288,24 @@ h1{font-size:min(14vw,52px)}
 *,::before,::after{animation:none!important;transition:none!important}
 html{scroll-behavior:auto}
 }
+
+/* Örnek çalışmalar (11 Ara 2026) */
+.ornekler{padding-block:clamp(80px,10vw,150px);border-top:2px solid var(--ink)}
+.ornek-bas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.ornek-bas p{font-size:19px;max-width:32em}
+.kartlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);margin-top:clamp(40px,5vw,72px)}
+.kart{display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.kart .ekran{display:block;border:2px solid var(--ink);border-radius:2px;overflow:hidden;background:var(--krem);transition:transform .45s var(--ease)}
+.kart .cubuk{display:flex;gap:6px;padding:9px 12px;border-bottom:2px solid var(--ink);background:var(--kagit)}
+.kart .cubuk i{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink)}
+.kart img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .8s var(--ease)}
+.kart:hover .ekran{transform:translateY(-8px)}
+.kart:hover img{transform:scale(1.04)}
+.kart .tur{margin-top:20px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7a5a28}
+.kart h3{margin-top:6px;font-size:clamp(24px,2.2vw,30px)}
+.kart p{margin-top:10px;color:#4a463f;font-size:16px}
+.kart .ac{margin-top:auto;padding-top:16px;font-weight:700;display:inline-flex;gap:8px;align-items:center}
+.kart:hover .ac{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1000px){.ornek-bas{grid-template-columns:minmax(0,1fr)}.kartlar{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:640px){.kartlar{grid-template-columns:minmax(0,1fr);gap:48px}}
+@media(prefers-reduced-motion:reduce){.kart .ekran,.kart img{transition:none}.kart:hover .ekran,.kart:hover img{transform:none}}

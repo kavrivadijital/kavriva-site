@@ -23,7 +23,7 @@ ${eski.replace('<link rel="stylesheet" href="style.css">', '<link rel="styleshee
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust" id="ust">
   <a class="marka" href="#giris" aria-label="Kavriva Dijital, sayfa başı">Kavriva <i>Dijital</i></a>
-  <nav id="menu" aria-label="Ana menü"><a href="#hizmetler">Hizmetler</a><a href="#dene">Sitenizi deneyin</a><a href="#yontem">Yöntem</a><a href="#fiyatlar">Fiyatlar</a><a href="#sorular">Sorular</a></nav>
+  <nav id="menu" aria-label="Ana menü"><a href="#hizmetler">Hizmetler</a><a href="#dene">Sitenizi deneyin</a><a href="#ornekler">Örnekler</a><a href="#yontem">Yöntem</a><a href="#fiyatlar">Fiyatlar</a><a href="#sorular">Sorular</a></nav>
   <a class="dugme kucuk" id="mesaj" href="#iletisim" aria-haspopup="dialog">Mesaj atın</a>
   <button class="mdugme" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
 </header>
@@ -67,6 +67,11 @@ ${eski.replace('<link rel="stylesheet" href="style.css">', '<link rel="styleshee
     <div class="ekranlar" aria-hidden="true"><div class="pencere"><div class="cubuk"><i></i><i></i><i></i><span id="adres"></span></div><div class="mini" id="genis"></div></div><div class="telefon"><div class="mini" id="dar"></div></div></div>
   </div>
 </section>
+
+<section class="ornekler" id="ornekler"><div class="kap">
+  <div class="ornek-bas"><h2>Örnek çalışmalar</h2><p>Nasıl çalıştığımızı görmeniz için üç farklı işe site hazırladık. Her birinde müşteriyi harekete geçiren, o işe özel bir bölüm var. <b>İşletmeler hayalîdir</b>; isimler, kişiler ve görseller temsilîdir.</p></div>
+  <div class="kartlar"><a class="kart" href="ornekler/mira-dis-klinigi/" target="_blank" rel="noopener"><span class="ekran"><span class="cubuk"><i></i><i></i><i></i></span><img src="ornekler/mira-dis-klinigi/kapak.webp" alt="Mira Diş Kliniği örnek sitesinin ana sayfası" width="960" height="600" loading="lazy"></span><span class="tur">Diş kliniği · örnek</span><h3>Mira Diş Kliniği</h3><p>Dokunulabilir ağız haritası: hasta dişine dokunur, hangi tedavinin konuşulabileceğini görür. Randevu mesajı kendiliğinden yazılır.</p><span class="ac">Siteyi açın <svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="kart" href="ornekler/filiz-sac-ekimi/" target="_blank" rel="noopener"><span class="ekran"><span class="cubuk"><i></i><i></i><i></i></span><img src="ornekler/filiz-sac-ekimi/kapak.webp" alt="Filiz Saç Ekimi örnek sitesinin ana sayfası" width="960" height="600" loading="lazy"></span><span class="tur">Saç ekimi · örnek</span><h3>Filiz Saç Ekimi</h3><p>Kaydırılabilir saç haritası 7 dökülme evresini gösterir. Ziyaretçi 4 fotoğrafını işaretler, ön değerlendirme mesajı hazırlanır.</p><span class="ac">Siteyi açın <svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="kart" href="ornekler/hezen-mobilya/" target="_blank" rel="noopener"><span class="ekran"><span class="cubuk"><i></i><i></i><i></i></span><img src="ornekler/hezen-mobilya/kapak.webp" alt="Hezen Mobilya örnek sitesinin ana sayfası" width="960" height="600" loading="lazy"></span><span class="tur">Mobilya atölyesi · örnek</span><h3>Hezen Mobilya</h3><p>Kumaşa dokununca koltuğun rengi değişir. Duvar ölçüsünü girin, koltuğun sığıp sığmadığını plan üzerinde görün.</p><span class="ac">Siteyi açın <svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+</div></section>
 
 <section class="yontem" id="yontem"><div class="kap">
   <h2>Sürprizsiz iş. Her adım yazılı ve sizin onayınızla.</h2>
